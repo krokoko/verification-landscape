@@ -12,7 +12,7 @@ Or open `index.html` in a browser. It is one self-contained file with no build s
 
 ## Contents
 
-- `index.html`: the page. A write-up, the verification layers and their tools, a map onto the SDLC, a rigour and scalability chart, a table of testing types and a table of interchange formats.
+- `index.html`: the write-up includes a [worked example of specification assurance](https://krokoko.github.io/verification-landscape/#specification-assurance) before implementation. The interactive catalogue maps verification layers and tools onto the SDLC and includes a rigour and scalability chart, testing types, requirements notations and interchange formats.
 - `catalog/links.json`: every source used in the research with its fetch status, and every tool homepage linked from the page.
 - `og.png`: the picture shown when a link to the page is shared.
 

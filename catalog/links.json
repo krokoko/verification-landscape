@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03",
-  "note": "Research sources first (with fetch status), then every tool homepage linked from index.html. Sources from the September 2026 build come first; the November 2026 refresh follows. The gap review of 27 November 2026 (version 1.0.0: maintainability, documentation, security, formats, twins and gate integrity) follows the refresh; its sources are marked as fetched by a research agent, a verifying agent, both, during editing or during the pre-publication audit. The specification assurance sources for version 1.1.0 follow the November audit and were checked on 3 December 2026. Third-party source material read during the research is listed under local_assets and is not redistributed.",
+  "generated": "2026-12-25",
+  "note": "Research sources first (with fetch status), then every tool homepage linked from index.html. Sources from the September 2026 build come first; the November 2026 refresh follows. The gap review of 27 November 2026 (version 1.0.0: maintainability, documentation, security, formats, twins and gate integrity) follows the refresh; its sources are marked as fetched by a research agent, a verifying agent, both, during editing or during the pre-publication audit. The specification assurance sources for version 1.1.0 follow the November audit and were checked on 3 December 2026. Rattle and Blood sources for version 1.2.0 were reviewed on 25 December 2026. Third-party source material read during the research is listed under local_assets and is not redistributed.",
   "research_sources": [
     {
       "url": "https://alperenkeles.com/posts/verifiability-is-the-limit/",
@@ -9865,6 +9865,24 @@
       "title": "Attempto Parsing Engine web service documentation",
       "used_for": "Available outputs include discourse representation structures and natural-language paraphrases.",
       "status": "reviewed, 3 December 2026"
+    },
+    {
+      "url": "https://github.com/anthropics/rattle/blob/main/README.md",
+      "title": "Anthropic Rattle",
+      "used_for": "AnTT contracts, trusted frontend, verified backends and maintenance status.",
+      "status": "reviewed, 25 December 2026"
+    },
+    {
+      "url": "https://github.com/anomalyco/blood/blob/dev/README.md",
+      "title": "Anomaly Blood",
+      "used_for": "Pre-alpha status, ownership checks and testing facilities.",
+      "status": "reviewed, 25 December 2026"
+    },
+    {
+      "url": "https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md",
+      "title": "Blood verify library",
+      "used_for": "Finite models, liveness, verdicts, shrinking and replay.",
+      "status": "reviewed, 25 December 2026"
     }
   ],
   "local_assets": [
@@ -11354,6 +11372,11 @@
       "used_for": "tool entry, layer: Formal specification & model checking"
     },
     {
+      "url": "https://github.com/anomalyco/blood/tree/dev/pkg/verify",
+      "title": "Blood verify (Anomaly)",
+      "used_for": "tool entry, layer: Formal specification & model checking"
+    },
+    {
       "url": "https://p-org.github.io/P/",
       "title": "P",
       "used_for": "tool entry, layer: Formal specification & model checking"
@@ -11466,6 +11489,11 @@
     {
       "url": "https://dafny.org/",
       "title": "Dafny",
+      "used_for": "tool entry, layer: Deductive verification & proof assistants"
+    },
+    {
+      "url": "https://github.com/anthropics/rattle",
+      "title": "Rattle (Anthropic)",
       "used_for": "tool entry, layer: Deductive verification & proof assistants"
     },
     {

@@ -377,7 +377,7 @@ section[id]{scroll-margin-top:6px}
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
-  <div class="eyebrow">Software verification &amp; validation · December 2026 · <span class="ver" title="Semantic versioning. Major: layers or sections reorganised. Minor: content added (tools, layers, sections). Patch: corrections and link fixes.">v1.1.0</span></div>
+  <div class="eyebrow">Software verification &amp; validation · December 2026 · <span class="ver" title="Semantic versioning. Major: layers or sections reorganised. Minor: content added (tools, layers, sections). Patch: corrections and link fixes.">v1.2.0</span></div>
   <h1>What you can <em>verify</em> is the limit of what you can automate.</h1>
   <p class="sub">A map of the methods and tools that let you trust software you did not write line by line. Pick a layer to see its tools and a plain-English explanation, and filter by SDLC stage, maturity or licensing.</p>
   <div class="stats" id="stats"></div>
@@ -987,6 +987,7 @@ const TOOLS = [
 // modelcheck
 ['Property Specification Patterns','modelcheck','Temporal logic for finite-state models, including LTL and CTL','prod','Academic',['spec','design'],'https://matthewbdwyer.github.io/psp/','Dwyer, Avrunin and Corbett pair a recurring obligation with the interval where it applies. Choose a response pattern to require an acknowledgement after every request, then select a scope and use its formula in a model checker.'],
 ['TLA+ / TLC / Apalache','modelcheck','Any (design level)','std','Open source',['design','spec'],'https://lamport.azurewebsites.net/tla/tla.html','Used across AWS for distributed protocols since ~2011; TLC extended with probabilistic simulation for latency SLAs and an ISO 26262 qualification suite.'],
+['Blood verify (Anomaly)','modelcheck','Blood','early','Open source',['design','impl','verify'],'https://github.com/anomalyco/blood/tree/dev/pkg/verify','Blood’s verify library checks safety and liveness on finite state models. Proved applies to the model. Bounded exploration and sampled runs have separate verdicts. Property and differential tests can shrink and replay failures. Pre-alpha.'],
 ['P','modelcheck','State machines (C#, Java codegen)','prod','Open source',['design','verify'],'https://p-org.github.io/P/','Developed at AWS since 2019 (S3, EBS, DynamoDB, Aurora); PeasyAI generates P state machines, specs and test drivers from design docs via MCP in Claude Code and Cursor.'],
 ['Alloy','modelcheck','Relational models','prod','Open source',['design','spec'],'https://alloytools.org/','Daniel Jackson’s relational modelling language, built for lightweight formal methods: small partial models, bounded automatic analysis.'],
 ['Stateright','modelcheck','Rust','maturing','Open source',['design','verify','ci'],'https://github.com/stateright/stateright','Model checker where the model is Rust code; last release v0.31.0 in July 2025.'],
@@ -1012,6 +1013,7 @@ const TOOLS = [
 ['Alive2','bounded','LLVM IR','maturing','Open source',['impl','ci'],'https://github.com/AliveToolkit/alive2','Bounded translation validator for LLVM: uses Z3 to check that optimisations refine the original code, via opt and clang plugins and the alive2.llvm.org checker.'],
 // deductive
 ['Dafny','deductive','Dafny → C#, Java, Go, JS, Python','prod','Open source',['impl','design'],'https://dafny.org/','Auto-active verifier; AWS verifies its Encryption SDK with it, and LLMs solved 82% of Dafny vericoding tasks against 44% for Verus and 27% for Lean.'],
+['Rattle (Anthropic)','deductive','Rattle / AnTT → x86 Linux','research','Open source',['spec','impl'],'https://github.com/anthropics/rattle','AnTT proofs establish requires and ensures contracts over compiler intermediate code (MIR). Verified backends preserve MIR semantics down to executable bytes. Source-to-MIR translation is trusted. Unmaintained research preview.'],
 ['Verus','deductive','Rust','maturing','Open source',['impl'],'https://github.com/verus-lang/verus','SMT-based verifier for Rust, including unsafe and concurrent code; it has been used to prove key primitives used by Amazon’s Nitro Isolation Engine.'],
 ['Lean 4 / Mathlib','deductive','Lean','prod','Open source',['spec','impl'],'https://lean-lang.org/','Proof assistant; AWS supports it and builds Cedar’s verified model in it; the Lean frameworks Loom and Velvet give a Dafny-like layer on top.'],
 ['Rocq (Coq)','deductive','Gallina, extraction to OCaml, Haskell','std','Open source',['spec','impl'],'https://rocq-prover.org/','Proof assistant behind the CompCert verified C compiler and the Verified Software Toolchain.'],
